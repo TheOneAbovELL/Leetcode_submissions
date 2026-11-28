@@ -119,6 +119,7 @@ My LeetCode submitted solutions (code only).
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -320,6 +321,7 @@ My LeetCode submitted solutions (code only).
 | [3876-construct-uniform-parity-array-ii](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -540,6 +542,7 @@ My LeetCode submitted solutions (code only).
 | [3634-minimum-removals-to-balance-array](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3634-minimum-removals-to-balance-array/) | Medium |
 | [3731-find-missing-elements](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3731-find-missing-elements/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -846,6 +849,7 @@ My LeetCode submitted solutions (code only).
 | [2812-find-the-safest-path-in-a-grid](https://github.com/TheOneAbovELL/Leetcode-/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/TheOneAbovELL/Leetcode-/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
